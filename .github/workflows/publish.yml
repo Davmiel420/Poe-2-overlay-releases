@@ -1,0 +1,24 @@
+name: Publier une version
+
+# Quand une nouvelle version est déposée dans incoming/, on en fait une release.
+on:
+  push:
+    paths: ["incoming/latest.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Créer la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(python3 -c "import json;print(json.load(open('incoming/latest.json'))['version'])")
+          gh release create "v$v" incoming/*.exe incoming/latest.json \
+            --title "PoE2 Overlay v$v" \
+            --notes "Installe le fichier *setup.exe*. Ensuite l'overlay se met à jour tout seul." --latest
