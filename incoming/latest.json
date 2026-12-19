@@ -1,0 +1,11 @@
+{
+  "version": "0.15.0",
+  "notes": "Nouvelle version de PoE2 Overlay",
+  "pub_date": "2026-12-19T13:33:56Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUlhNNDhENzdBSE1tMlhCMi9ZZExPK0VRekgxbk5GaTBpRHNJV1N0ZGtQWmgzck56ZWJIb1RNWVY3WHJnSkExbFRZeU81aWU4ZzZHRmlZVTJJU3NmYW95MElUd21DM2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg3MjM2CWZpbGU6UG9FMi5PdmVybGF5XzAuMTUuMF94NjQtc2V0dXAuZXhlCmRheVExSCtWcUV4R2lLcXExZEF2L2RLZ1VoN2FydVNpcHZrQ29DempodFVUbkdzYkU5NnNEUHZiMVRudW5oTnBBNjJGaVE0ZzJPb2NwWWVpeU5lSkNRPT0K",
+      "url": "https://github.com/Davmiel420/Poe-2-overlay-releases/releases/download/v0.15.0/PoE2.Overlay_0.15.0_x64-setup.exe"
+    }
+  }
+}
