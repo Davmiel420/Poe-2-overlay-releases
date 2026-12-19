@@ -1,11 +1,11 @@
 {
-  "version": "0.18.0",
+  "version": "0.18.1",
   "notes": "Nouvelle version de PoE2 Overlay",
-  "pub_date": "2026-12-19T17:42:45Z",
+  "pub_date": "2026-12-19T17:57:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUlhNNDhENzdBSEozWjlTd0lQbWZMSGxTNjF4bU5xYmlNbENuQ0RkaHk1MHRJOHFNU3hUSlhER1A5cnV2eXgvWkxmTkw5VE5HMkZIdWZLQkIrSFBxWkZaYmg1MG1GOUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAyMTY1CWZpbGU6UG9FMi5PdmVybGF5XzAuMTguMF94NjQtc2V0dXAuZXhlCkFwRUhSY2VSa0dLSkx0M3JYUkw3R29ua0dxRGFocGFGZ1J1cUJzYmgxcTl1MWNtS0RwMEdsTXVzQU9XVy8vNGRhdk1wTEZuMkw4RWNNeERHK0Y1eERnPT0K",
-      "url": "https://github.com/Davmiel420/Poe-2-overlay-releases/releases/download/v0.18.0/PoE2.Overlay_0.18.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUlhNNDhENzdBSE5kZXJQUnRaYno5WGlEQkV4a1hPeGlWN1IyUm1IeUx4TTVYOTAyL2xJZnU3QlpzcVQydSs2QXZxbDkzUTJBYUd5Q2xTTGhRS2VYcFZVeFd5YTY5YXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAzMDM4CWZpbGU6UG9FMi5PdmVybGF5XzAuMTguMV94NjQtc2V0dXAuZXhlCkZ2ZmlBb3pqMDRweUs3YU56cjd6V1Z1UEZuMmQrQmNSTHc0R1B0YWZtVGpObWNFQ2JjWkhLdVVDR2dYMlF5OEVYaks4MURVOEdQUXgvRTdEY2cwQ0RRPT0K",
+      "url": "https://github.com/Davmiel420/Poe-2-overlay-releases/releases/download/v0.18.1/PoE2.Overlay_0.18.1_x64-setup.exe"
     }
   }
 }
